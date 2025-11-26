@@ -1,0 +1,87 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f8ff; /* Light blue background */
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 320px;
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    margin-bottom: 20px;
+    padding: 10px;
+    font-size: 24px;
+    text-align: right;
+    border: none;
+    background-color: #e6f7ff; /* Lighter blue for display */
+    color: #333;
+    border-radius: 10px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+}
+
+button {
+    padding: 15px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #f8f8ff; /* Light gray buttons */
+    color: #555;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #e0e0e0;
+}
+
+.operator {
+    background-color: #b0e2ff; /* Light turquoise for operators */
+    color: #fff;
+}
+
+.operator:hover {
+    background-color: #87ceeb;
+}
+
+.clear {
+    background-color: #ffb6c1; /* Light pink for clear */
+    color: #fff;
+}
+
+.clear:hover {
+    background-color: #ff7fa0;
+}
+
+.delete {
+    background-color: #a0db8e; /* Light green for delete */
+    color: #fff;
+}
+
+.delete:hover {
+    background-color: #90ee90;
+}
+
+.equals {
+    background-color: #98fb98; /* Pale green for equals */
+    color: #fff;
+    grid-column: span 2;
+}
+
+.equals:hover {
+    background-color: #90ee90;
+}
